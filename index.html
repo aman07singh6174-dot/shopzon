@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>shopzon — Everything you need, delivered</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- TOP STRIP -->
+    <div class="top-strip">Free delivery on orders above ₹499 &nbsp;|&nbsp; New user? Get 10% off your first order</div>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header-row">
+            <a href="#" class="logo">shop<span>zon</span></a>
+
+            <div class="deliver-to">
+                <span class="pin">📍</span>
+                <div>
+                    <div class="deliver-label">Deliver to</div>
+                    <div class="deliver-value">Ghaziabad 201001</div>
+                </div>
+            </div>
+
+            <div class="search-bar">
+                <select id="categorySelect" class="search-category">
+                    <option value="all">All</option>
+                    <option value="electronics">Electronics</option>
+                    <option value="fashion">Fashion</option>
+                    <option value="home">Home</option>
+                    <option value="books">Books</option>
+                </select>
+                <input type="text" id="searchInput" class="search-input" placeholder="Search shopzon.in">
+                <button class="search-btn" id="searchBtn">🔍</button>
+            </div>
+
+            <div class="header-actions">
+                <div class="header-item account-item">
+                    <div class="line1">Hello, sign in</div>
+                    <div class="line2">Account &amp; Lists ▾</div>
+                </div>
+                <div class="header-item">
+                    <div class="line1">Returns</div>
+                    <div class="line2">&amp; Orders</div>
+                </div>
+                <div class="header-item cart-item" id="cartBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                    <span class="line2">Cart</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- SUB NAV -->
+        <nav class="sub-nav">
+            <span class="nav-all">☰ All</span>
+            <a href="#" data-filter="electronics">Electronics</a>
+            <a href="#" data-filter="fashion">Fashion</a>
+            <a href="#" data-filter="home">Home &amp; Kitchen</a>
+            <a href="#" data-filter="books">Books</a>
+            <a href="#" data-filter="all">Today's Deals</a>
+            <a href="#" data-filter="all">Customer Service</a>
+            <a href="#" data-filter="all">New Releases</a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-slide">
+            <h1>Big Summer Sale</h1>
+            <p>Up to 60% off Electronics, Fashion &amp; more</p>
+        </div>
+    </section>
+
+    <!-- MAIN -->
+    <main class="main-content">
+
+        <div class="results-bar">
+            <h2 id="sectionTitle">Recommended for you</h2>
+            <span id="resultsCount"></span>
+        </div>
+
+        <div class="product-grid" id="productGrid"></div>
+    </main>
+
+    <!-- CART DRAWER -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button id="closeCart" class="close-btn">✕</button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">Subtotal: <span id="cartTotal">₹0</span></div>
+            <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </aside>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <button class="back-to-top" id="backToTop">Back to top</button>
+        <div class="footer-columns">
+            <div class="footer-col">
+                <h4>Get to Know Us</h4>
+                <a href="#">About shopzon</a>
+                <a href="#">Careers</a>
+                <a href="#">Press Releases</a>
+            </div>
+            <div class="footer-col">
+                <h4>Connect with Us</h4>
+                <a href="#">Facebook</a>
+                <a href="#">Twitter</a>
+                <a href="#">Instagram</a>
+            </div>
+            <div class="footer-col">
+                <h4>Make Money with Us</h4>
+                <a href="#">Sell on shopzon</a>
+                <a href="#">Become an Affiliate</a>
+                <a href="#">Advertise Your Products</a>
+            </div>
+            <div class="footer-col">
+                <h4>Let Us Help You</h4>
+                <a href="#">Your Account</a>
+                <a href="#">Returns Centre</a>
+                <a href="#">Help</a>
+            </div>
+        </div>
+        <div class="footer-logo">shop<span>zon</span></div>
+        <div class="footer-copy">© 2026 shopzon.in — Demo clone built for learning purposes</div>
+    </footer>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
